@@ -9,6 +9,23 @@ fr:
   buildFuture: true
   params:
     contact_details:
+      emails:
+        email:
+          label: >-
+            alizeeperroux69@gmail.com
+          value: >-
+            mailto:alizeeperroux69@gmail.com
+      social_networks:
+        instagram:
+          label: >-
+            alizeeperroux
+          value: >-
+            https://instagram.com/alizeeperroux
+        youtube:
+          label: >-
+            alizeeperrouxstudiographique35
+          value: >-
+            https://www.youtube.com/@alizeeperrouxstudiographique35
 
   taxonomies:
     administrator: administrators
